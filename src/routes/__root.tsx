@@ -113,6 +113,7 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR">
       <head>
+        <script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async />
         <HeadContent />
       </head>
       <body>
